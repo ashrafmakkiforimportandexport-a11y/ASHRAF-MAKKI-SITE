@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أشرف مكي للإستيراد والتصدير | الخرطوم - السودان</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-dark: #0a111f;
+            --secondary-dark: #111b2e;
+            --card-bg: #162238;
+            --gold: #d4af37;
+            --gold-hover: #f0c84b;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: rgba(212, 175, 55, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: rgba(10, 17, 31, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 5%;
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--gold);
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+        .hero {
+            padding: 7rem 5% 5rem;
+            text-align: center;
+            background: radial-gradient(circle at top center, #1a2947 0%, var(--primary-dark) 75%);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .hero-container {
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .location-badge {
+            display: inline-block;
+            background: rgba(212, 175, 55, 0.12);
+            color: var(--gold);
+            border: 1px solid var(--border-color);
+            padding: 0.4rem 1.4rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 1.8rem;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            line-height: 1.4;
+            color: var(--text-light);
+        }
+
+        .about-stats {
+            padding: 4rem 5%;
+            background-color: var(--secondary-dark);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .stats-grid {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .stat-box {
+            background: var(--card-bg);
+            padding: 2.5rem 2rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .sectors {
+            padding: 5.5rem 5%;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--gold);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.8rem;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 25%;
+            width: 50%;
+            height: 3px;
+            background: var(--gold);
+            border-radius: 2px;
+        }
+
+        .sectors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.8rem;
+        }
+
+        .sector-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sector-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .sector-num {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--gold);
+            background: rgba(212, 175, 55, 0.1);
+            display: inline-block;
+            padding: 0.25rem 0.85rem;
+            border-radius: 6px;
+            margin-bottom: 1rem;
+        }
+
+        .sector-card h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 0.75rem;
+        }
+
+        .sector-card p {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+        .contact {
+            background-color: var(--secondary-dark);
+            padding: 5.5rem 5%;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .contact-info, .contact-form {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .info-item {
+            margin-bottom: 1.8rem;
+        }
+
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item strong {
+            display: block;
+            color: var(--gold);
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .info-item span, .info-item a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 1.05rem;
+            direction: ltr;
+            display: inline-block;
+        }
+
+        .info-item a:hover {
+            color: var(--gold);
+        }
+
+        .form-group {
+            margin-bottom: 1.3rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            background: var(--primary-dark);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-light);
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .form-control:focus {
+            border-color: var(--gold);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 1rem;
+            background: var(--gold);
+            color: var(--primary-dark);
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background: var(--gold-hover);
+        }
+
+        footer {
+            background: #060b14;
+            text-align: center;
+            padding: 2rem 5%;
+            border-top: 1px solid var(--border-color);
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                gap: 1.2rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .hero h1 {
+                font-size: 1.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#home" class="logo">أشرف مكي للإستيراد والتصدير</a>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#sectors">قطاعاتنا وخدماتنا</a></li>
+                    <li><a href="#contact">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="location-badge">الخرطوم - السودان</div>
+            <h1>الإستيراد والتصدير والاستثمار والشراكة في الصناعة والتجارة والإقتصاد</h1>
+        </div>
+    </section>
+
+    <section id="about" class="about-stats">
+        <div class="stats-grid">
+            <div class="stat-box">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">امتثال قانوني ورقابي</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-number">B2B</span>
+                <span class="stat-label">شراكات تجارية واستثمارية دولية</span>
+            </div>
+        </div>
+    </section>
+    <section id="sectors" class="sectors">
+        <div class="section-header">
+            <h2>قطاعاتنا وخدماتنا</h2>
+        </div>
+
+        <div class="sectors-grid">
+            <div class="sector-card">
+                <span class="sector-num">01</span>
+                <h3>الذهب والتعدين</h3>
+                <p>استيراد وتصدير الذهب الخام والمُصفّى والاستثمار في قطاع التعدين.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">02</span>
+                <h3>النفط والطاقة</h3>
+                <p>استيراد وتوريد المشتقات النفطية، والاستثمار في مشاريع الطاقة.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">03</span>
+                <h3>السلع الغذائية الأساسية</h3>
+                <p>استيراد وتأمين احتياجات الأسواق من السلع الاستراتيجية.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">04</span>
+                <h3>مواد البناء والتشييد</h3>
+                <p>استيراد وتصدير جميع مواد البناء والتشييد.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">05</span>
+                <h3>الزراعة والإنتاج الحيواني</h3>
+                <p>الاستثمار في المشاريع الزراعية وتصدير المحاصيل.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">06</span>
+                <h3>القطاع الصناعي</h3>
+                <p>بناء شراكات صناعية، وتوريد خطوط الإنتاج.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">07</span>
+                <h3>البنى التحتية وتطوير المدن</h3>
+                <p>الاستثمار وتنفيذ الشراكات الاستراتيجية في مشاريع التطوير الحضري والعمراني، وبناء المدن الحديثة والمستدامة.</p>
+            </div>
+            <div class="sector-card">
+                <span class="sector-num">08</span>
+                <h3>الصحة والتعليم</h3>
+                <p>الاستثمار في تطوير الصحة والتعليم.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">09</span>
+                <h3>التكنولوجيا والاتصالات</h3>
+                <p>الاستثمار في مجال التكنولوجيا والاتصالات.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">10</span>
+                <h3>النقل</h3>
+                <p>الاستثمار في النقل.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">11</span>
+                <h3>السياحة</h3>
+                <p>الاستثمار في السياحة.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">12</span>
+                <h3>البيئة</h3>
+                <p>الاستثمار والشراكات في مجالات البيئة.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">13</span>
+                <h3>الاستثمار والتمويل التجاري</h3>
+                <p>الشراكات في مجالات الاستثمار المختلفة والتمويل التجاري.</p>
+            </div>
+
+            <div class="sector-card">
+                <span class="sector-num">14</span>
+                <h3>الرياضة والإعلام</h3>
+                <p>الاستثمار في تطوير الرياضة والإعلام.</p>
+            </div>
+        </div>
+    </section>
+    <!-- الجزء 7 (أ): قسم التواصل وبيانات الشركة -->
+    <section id="contact" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-400 font-semibold tracking-wider uppercase text-sm">ابدأ شراكتك معنا</span>
+                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">تواصل مع أشرف مكي للاستيراد والتصدير</h2>
+                <p class="text-slate-300 text-lg">يسعدنا استقبال استفسارات الشركات والمستثمرين. فريقنا في الخرطوم جاهز للتواصل وتقديم كافة التفاصيل الفنية والتجارية المتعلقة بقطاع تعدين الذهب.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-start">
+                <!-- بيانات التواصل -->
+                <div class="lg:col-span-2 bg-slate-800/80 backdrop-blur-sm p-8 rounded-2xl border border-slate-700 space-y-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-amber-400 mb-6">معلومات الاتصال المباشر</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">المقر الرئيسي</h4>
+                                    <p class="text-slate-300 mt-1">جمهورية السودان - الخرطوم</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">البريد الإلكتروني الرسمي</h4>
+                                    <a href="mailto:ashraf-makki@ashraf-makki.com" class="text-amber-400 hover:text-amber-300 mt-1 block dir-ltr text-right">ashraf-makki@ashraf-makki.com</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white">الموقع الإلكتروني</h4>
+                                    <a href="https://ashraf-makki.com" class="text-amber-400 hover:text-amber-300 mt-1 block">https://ashraf-makki.com</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- الجزء 7 (ب): نموذج الإرسال التفاعلي -->
+                <div class="lg:col-span-3 bg-white text-slate-900 p-8 md:p-10 rounded-2xl shadow-xl">
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="fullName" class="block text-sm font-semibold text-slate-700 mb-2">الاسم الكامل / اسم الشركة</label>
+                                <input type="text" id="fullName" required placeholder="أدخل الاسم أو اسم الشركة"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition">
+                            </div>
+                            <div>
+                                <label for="contactInfo" class="block text-sm font-semibold text-slate-700 mb-2">البريد الإلكتروني أو رقم الهاتف</label>
+                                <input type="text" id="contactInfo" required placeholder="example@company.com / +249..."
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-sm font-semibold text-slate-700 mb-2">موضوع التواصل</label>
+                            <select id="subject"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition bg-white">
+                                <option value="تصدير / شراء الذهب وفق القنوات الرسمية">تصدير / شراء الذهب وفق القنوات الرسمية</option>
+                                <option value="توريد معدات وتقنيات تعدين الذهب">توريد معدات وتقنيات تعدين الذهب</option>
+                                <option value="شراكة استثمارية في قطاع التعدين">شراكة استثمارية في قطاع التعدين</option>
+                                <option value="استفسار عام">استفسار عام</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-slate-700 mb-2">تفاصيل الطلب أو الاستفسار</label>
+                            <textarea id="message" rows="4" required placeholder="اكتب تفاصيل استفسارك أو متطلبات التوريد والشراكة..."
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition"></textarea>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold py-4 px-6 rounded-xl transition duration-300 shadow-lg hover:shadow-amber-500/25 flex items-center justify-center gap-2 cursor-pointer">
+                            <span>إرسال الرسالة عبر البريد الإلكتروني</span>
+                            <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </button>
+
+                        <p id="formStatus" class="hidden text-center text-sm font-medium text-emerald-600 bg-emerald-50 py-3 px-4 rounded-xl border border-emerald-200">
+                            جارٍ فتح تطبيق البريد لإرسال رسالتك إلى ashraf-makki@ashraf-makki.com...
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة (الفوتر) -->
+    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+            <p>جميع الحقوق محفوظة © 2026 - أشرف مكي للاستيراد والتصدير | الخرطوم، السودان</p>
+            <a href="https://ashraf-makki.com" class="text-amber-400 hover:text-amber-300 transition">https://ashraf-makki.com</a>
+        </div>
+    </footer>
+
+    <!-- كود جافاسكريبت لمعالجة نموذج التواصل -->
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const fullName = document.getElementById('fullName').value.trim();
+            const contactInfo = document.getElementById('contactInfo').value.trim();
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value.trim();
+            const statusEl = document.getElementById('formStatus');
+
+            statusEl.classList.remove('hidden');
+
+            const recipient = 'ashraf-makki@ashraf-makki.com';
+            const emailSubject = encodeURIComponent(`استفسار من الموقع: ${subject} - ${fullName}`);
+            const emailBody = encodeURIComponent(
+                `الاسم / الشركة: ${fullName}\n` +
+                `بيانات التواصل: ${contactInfo}\n` +
+                `الموضوع: ${subject}\n\n` +
+                `تفاصيل الرسالة:\n${message}`
+            );
+
+            setTimeout(() => {
+                window.location.href = `mailto:${recipient}?subject=${emailSubject}&body=${emailBody}`;
+            }, 600);
+        });
+    </script>
+</body>
+</html>
