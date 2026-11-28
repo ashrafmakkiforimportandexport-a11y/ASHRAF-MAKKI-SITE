@@ -32,7 +32,6 @@
             color: var(--text-light);
             line-height: 1.7;
         }
-
         header {
             background-color: rgba(10, 17, 31, 0.95);
             backdrop-filter: blur(10px);
@@ -123,7 +122,6 @@
             gap: 2rem;
             text-align: center;
         }
-
         .stat-box {
             background: var(--card-bg);
             padding: 2.5rem 2rem;
@@ -169,7 +167,6 @@
             display: inline-block;
             padding-bottom: 0.8rem;
         }
-
         .section-header h2::after {
             content: '';
             position: absolute;
@@ -213,7 +210,6 @@
             border-radius: 6px;
             margin-bottom: 1rem;
         }
-
         .sector-card h3 {
             font-size: 1.3rem;
             font-weight: 700;
@@ -225,6 +221,7 @@
             color: var(--text-muted);
             font-size: 1rem;
         }
+
         .contact {
             background-color: var(--secondary-dark);
             padding: 5.5rem 5%;
@@ -257,7 +254,6 @@
         .info-item:last-child {
             margin-bottom: 0;
         }
-
         .info-item strong {
             display: block;
             color: var(--gold);
@@ -308,7 +304,6 @@
             resize: vertical;
             min-height: 120px;
         }
-
         .btn-submit {
             width: 100%;
             padding: 1rem;
@@ -366,7 +361,6 @@
             </nav>
         </div>
     </header>
-
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="location-badge">الخرطوم - السودان</div>
@@ -386,6 +380,7 @@
             </div>
         </div>
     </section>
+
     <section id="sectors" class="sectors">
         <div class="section-header">
             <h2>قطاعاتنا وخدماتنا</h2>
@@ -433,6 +428,7 @@
                 <h3>البنى التحتية وتطوير المدن</h3>
                 <p>الاستثمار وتنفيذ الشراكات الاستراتيجية في مشاريع التطوير الحضري والعمراني، وبناء المدن الحديثة والمستدامة.</p>
             </div>
+
             <div class="sector-card">
                 <span class="sector-num">08</span>
                 <h3>الصحة والتعليم</h3>
@@ -476,102 +472,71 @@
             </div>
         </div>
     </section>
-    <!-- الجزء 7 (أ): قسم التواصل وبيانات الشركة -->
-    <section id="contact" class="py-20 bg-slate-900 text-white relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-amber-400 font-semibold tracking-wider uppercase text-sm">ابدأ شراكتك معنا</span>
-                <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4">تواصل مع أشرف مكي للاستيراد والتصدير</h2>
-                <p class="text-slate-300 text-lg">يسعدنا استقبال استفسارات الشركات والمستثمرين. فريقنا في الخرطوم جاهز للتواصل وتقديم كافة التفاصيل الفنية والتجارية المتعلقة بقطاع تعدين الذهب.</p>
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="section-header">
+                <h2>تواصل مع أشرف مكي للاستيراد والتصدير</h2>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-start">
-                <!-- بيانات التواصل -->
-                <div class="lg:col-span-2 bg-slate-800/80 backdrop-blur-sm p-8 rounded-2xl border border-slate-700 space-y-8">
-                    <div>
-                        <h3 class="text-xl font-bold text-amber-400 mb-6">معلومات الاتصال المباشر</h3>
-                        <div class="space-y-6">
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <h4 class="font-semibold text-white">المقر الرئيسي</h4>
-                                    <p class="text-slate-300 mt-1">جمهورية السودان - الخرطوم</p>
-                                </div>
-                            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <strong>المقر الرئيسي</strong>
+                        <span style="direction: rtl;">جمهورية السودان - الخرطوم</span>
+                    </div>
 
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <h4 class="font-semibold text-white">البريد الإلكتروني الرسمي</h4>
-                                    <a href="mailto:ashraf-makki@ashraf-makki.com" class="text-amber-400 hover:text-amber-300 mt-1 block dir-ltr text-right">ashraf-makki@ashraf-makki.com</a>
-                                </div>
-                            </div>
+                    <div class="info-item">
+                        <strong>البريد الإلكتروني الرسمي</strong>
+                        <a href="mailto:ashraf-makki@ashraf-makki.com">ashraf-makki@ashraf-makki.com</a>
+                    </div>
 
-                            <div class="flex items-start gap-4">
-                                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 shrink-0">
-                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/>
-                                    </svg>
-                                </div>
-                                <div>
-                                    <h4 class="font-semibold text-white">الموقع الإلكتروني</h4>
-                                    <a href="https://ashraf-makki.com" class="text-amber-400 hover:text-amber-300 mt-1 block">https://ashraf-makki.com</a>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="info-item">
+                        <strong>الموقع الإلكتروني</strong>
+                        <a href="https://ashraf-makki.com">https://ashraf-makki.com</a>
                     </div>
                 </div>
-                <!-- الجزء 7 (ب): نموذج الإرسال التفاعلي -->
-                <div class="lg:col-span-3 bg-white text-slate-900 p-8 md:p-10 rounded-2xl shadow-xl">
-                    <form id="contactForm" class="space-y-6">
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div>
-                                <label for="fullName" class="block text-sm font-semibold text-slate-700 mb-2">الاسم الكامل / اسم الشركة</label>
-                                <input type="text" id="fullName" required placeholder="أدخل الاسم أو اسم الشركة"
-                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition">
-                            </div>
-                            <div>
-                                <label for="contactInfo" class="block text-sm font-semibold text-slate-700 mb-2">البريد الإلكتروني أو رقم الهاتف</label>
-                                <input type="text" id="contactInfo" required placeholder="example@company.com / +249..."
-                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition">
-                            </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="fullName">الاسم الكامل / اسم الشركة</label>
+                            <input type="text" id="fullName" class="form-control" required placeholder="أدخل الاسم أو اسم الشركة">
                         </div>
 
-                        <div>
-                            <label for="subject" class="block text-sm font-semibold text-slate-700 mb-2">موضوع التواصل</label>
-                            <select id="subject"
-                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition bg-white">
-                                <option value="تصدير / شراء الذهب وفق القنوات الرسمية">تصدير / شراء الذهب وفق القنوات الرسمية</option>
-                                <option value="توريد معدات وتقنيات تعدين الذهب">توريد معدات وتقنيات تعدين الذهب</option>
-                                <option value="شراكة استثمارية في قطاع التعدين">شراكة استثمارية في قطاع التعدين</option>
-                                <option value="استفسار عام">استفسار عام</option>
+                        <div class="form-group">
+                            <label for="contactInfo">البريد الإلكتروني أو رقم الهاتف</label>
+                            <input type="text" id="contactInfo" class="form-control" required placeholder="example@company.com / +249...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">موضوع التواصل</label>
+                            <select id="subject" class="form-control">
+                                <option value="الذهب والتعدين">الذهب والتعدين</option>
+                                <option value="النفط والطاقة">النفط والطاقة</option>
+                                <option value="السلع الغذائية الأساسية">السلع الغذائية الأساسية</option>
+                                <option value="مواد البناء والتشييد">مواد البناء والتشييد</option>
+                                <option value="الزراعة والإنتاج الحيواني">الزراعة والإنتاج الحيواني</option>
+                                <option value="القطاع الصناعي">القطاع الصناعي</option>
+                                <option value="البنى التحتية وتطوير المدن">البنى التحتية وتطوير المدن</option>
+                                <option value="الصحة والتعليم">الصحة والتعليم</option>
+                                <option value="التكنولوجيا والاتصالات">التكنولوجيا والاتصالات</option>
+                                <option value="النقل">النقل</option>
+                                <option value="السياحة">السياحة</option>
+                                <option value="البيئة">البيئة</option>
+                                <option value="الاستثمار والتمويل التجاري">الاستثمار والتمويل التجاري</option>
+                                <option value="الرياضة والإعلام">الرياضة والإعلام</option>
+                                <option value="استفسار عام / شراكة استراتيجية">استفسار عام / شراكة استراتيجية</option>
                             </select>
                         </div>
 
-                        <div>
-                            <label for="message" class="block text-sm font-semibold text-slate-700 mb-2">تفاصيل الطلب أو الاستفسار</label>
-                            <textarea id="message" rows="4" required placeholder="اكتب تفاصيل استفسارك أو متطلبات التوريد والشراكة..."
-                                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition"></textarea>
+                        <div class="form-group">
+                            <label for="message">تفاصيل الطلب أو الاستفسار</label>
+                            <textarea id="message" class="form-control" required placeholder="اكتب تفاصيل استفسارك أو متطلبات التوريد والشراكة..."></textarea>
                         </div>
 
-                        <button type="submit"
-                            class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold py-4 px-6 rounded-xl transition duration-300 shadow-lg hover:shadow-amber-500/25 flex items-center justify-center gap-2 cursor-pointer">
-                            <span>إرسال الرسالة عبر البريد الإلكتروني</span>
-                            <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                            </svg>
-                        </button>
+                        <button type="submit" class="btn-submit">إرسال الرسالة عبر البريد الإلكتروني</button>
 
-                        <p id="formStatus" class="hidden text-center text-sm font-medium text-emerald-600 bg-emerald-50 py-3 px-4 rounded-xl border border-emerald-200">
+                        <p id="formStatus" style="display: none; text-align: center; margin-top: 1rem; color: var(--gold); font-weight: 600;">
                             جارٍ فتح تطبيق البريد لإرسال رسالتك إلى ashraf-makki@ashraf-makki.com...
                         </p>
                     </form>
@@ -580,15 +545,10 @@
         </div>
     </section>
 
-    <!-- تذييل الصفحة (الفوتر) -->
-    <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-            <p>جميع الحقوق محفوظة © 2026 - أشرف مكي للاستيراد والتصدير | الخرطوم، السودان</p>
-            <a href="https://ashraf-makki.com" class="text-amber-400 hover:text-amber-300 transition">https://ashraf-makki.com</a>
-        </div>
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 - أشرف مكي للاستيراد والتصدير | الخرطوم، السودان</p>
     </footer>
 
-    <!-- كود جافاسكريبت لمعالجة نموذج التواصل -->
     <script>
         document.getElementById('contactForm').addEventListener('submit', function(e) {
             e.preventDefault();
@@ -599,7 +559,7 @@
             const message = document.getElementById('message').value.trim();
             const statusEl = document.getElementById('formStatus');
 
-            statusEl.classList.remove('hidden');
+            statusEl.style.display = 'block';
 
             const recipient = 'ashraf-makki@ashraf-makki.com';
             const emailSubject = encodeURIComponent(`استفسار من الموقع: ${subject} - ${fullName}`);
